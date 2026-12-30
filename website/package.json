@@ -5,7 +5,7 @@
   "description": "FutureSelf download site and account API",
   "engines": { "node": "22.x" },
   "dependencies": {
-    "mongodb": "^6.8.0",
+    "mongodb": "^7.9.0",
     "nodemailer": "^10.3.1"
   }
 }
